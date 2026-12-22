@@ -1,56 +1,34 @@
-# Kabeesh N.  
-### AI/ML Engineering Student · Software & Product Builder
+# Kabeesh N — Official Portfolio
 
-I build practical software products at the intersection of **AI, automation, and application engineering**. I’m currently studying Artificial Intelligence and Machine Learning at **SNS College of Technology, Coimbatore, India**.
+Official portfolio of **Kabeesh N**, an Artificial Intelligence and Machine Learning student at SNS College of Technology, Coimbatore, India.
 
-My focus is turning real problems into useful products: understanding requirements, building features, testing workflows, and improving reliability.
+- **Live portfolio:** https://kabeesh395-oss.github.io/kabeesh395-oss/
+- **LinkedIn:** https://www.linkedin.com/in/kabeesh-neelamegam
+- **GitHub:** https://github.com/kabeesh395-oss
+- **Contact:** kabeesh395@gmail.com
 
-[Portfolio](https://kabeesh395-oss.github.io/kabeesh395-oss/) · [LinkedIn](https://www.linkedin.com/in/kabeesh-neelamegam) · [Email](mailto:kabeesh395@gmail.com) · [GitHub](https://github.com/kabeesh395-oss)
+## About
 
----
+I build practical software products and explore AI-powered workflows, automation, and application engineering. My current focus is strengthening programming and software engineering foundations while improving testing, documentation, reliability, and usability.
 
-## What I’m working on
+## Selected projects
 
-| Project | What it does | Repository |
+| Project | Focus | Repository |
 |---|---|---|
-| **StudyMate** | AI-assisted study workflows for learning from documents and preparing for exams | [STUDY-MATE](https://github.com/kabeesh395-oss/STUDY-MATE) |
-| **Career Hub** | Career-readiness workflows for resumes, skills, and interview preparation | [career](https://github.com/kabeesh395-oss/career) |
-| **BENXAUTOMATION** | Automation workflows for creating and managing video content | [BENXAUTOMATION](https://github.com/kabeesh395-oss/BENXAUTOMATION) |
-| **AutoClip** | Video clipping workflow using local transcription and analysis tools | [AutoClip](https://github.com/kabeesh395-oss/AutoClip) |
+| StudyMate | Student learning and exam-preparation workflows | [STUDY-MATE](https://github.com/kabeesh395-oss/STUDY-MATE) |
+| Career Hub | Career-readiness workflows for students | [career](https://github.com/kabeesh395-oss/career) |
+| BENXAUTOMATION | Video and content workflow automation | [BENXAUTOMATION](https://github.com/kabeesh395-oss/BENXAUTOMATION) |
+| AutoClip | Transcription-assisted video clipping workflow | [AutoClip](https://github.com/kabeesh395-oss/AutoClip) |
 
-These are active development projects. I’m continuously improving implementation quality, testing, documentation, and usability.
+Projects are under active development; descriptions communicate their focus rather than claiming production readiness.
 
-## Technical interests
+## Website and search indexing
 
-- **Languages:** Python, Java, JavaScript
-- **AI:** Generative AI integration, machine-learning fundamentals, local AI workflows
-- **Application development:** Android, Kotlin, frontend and backend development
-- **Backend & data:** Node.js, REST APIs, SQLite, Firebase
-- **Tools:** Git, GitHub Actions, Docker, VS Code, Android Studio
+The site is a responsive static HTML portfolio hosted with GitHub Pages. It includes:
+- Descriptive page title and meta description
+- Canonical URL and social sharing metadata
+- Schema.org Person structured data
+- `robots.txt` and `sitemap.xml`
+- Semantic page sections and links to verified public profiles
 
-I use these technologies across learning exercises and project work; this list is not a claim of expert-level proficiency in every tool.
-
-## How I like to collaborate
-
-I’m interested in:
-- Open-source contributions and beginner-friendly project collaboration
-- AI/ML and software engineering projects
-- Hackathons and practical problem-solving
-- Internships and opportunities to learn from engineering teams
-
-If you’re working on a useful product or have an issue where I can contribute, open an issue or reach out on LinkedIn.
-
-## Current learning focus
-
-- Strengthening Python, data structures, and software engineering fundamentals
-- Building dependable AI-powered application workflows
-- Improving testing, debugging, API integration, and deployment practices
-- Learning to design products around real user needs
-
----
-
-<div align="center">
-
-**Build useful things. Test them properly. Keep improving.**
-
-</div>
+To request indexing, add the site property in [Google Search Console](https://search.google.com/search-console), verify ownership, submit `https://kabeesh395-oss.github.io/kabeesh395-oss/sitemap.xml`, and use URL Inspection to request indexing of the homepage. Google decides when and where pages appear; ranking cannot be guaranteed.
