@@ -1,6 +1,6 @@
-# Kabeesh N — Official Portfolio
+# Kabeesh.N — Official Portfolio
 
-Official portfolio of **Kabeesh N**, an Artificial Intelligence and Machine Learning student at SNS College of Technology, Coimbatore, India.
+Official portfolio of **Kabeesh.N**, an Artificial Intelligence and Machine Learning student at SNS College of Technology, Coimbatore, India.
 
 - **Live portfolio:** https://kabeesh395-oss.github.io/kabeesh395-oss/
 - **LinkedIn:** https://www.linkedin.com/in/kabeesh-neelamegam
@@ -32,3 +32,7 @@ The site is a responsive static HTML portfolio hosted with GitHub Pages. It incl
 - Semantic page sections and links to verified public profiles
 
 To request indexing, add the site property in [Google Search Console](https://search.google.com/search-console), verify ownership, submit `https://kabeesh395-oss.github.io/kabeesh395-oss/sitemap.xml`, and use URL Inspection to request indexing of the homepage. Google decides when and where pages appear; ranking cannot be guaranteed.
+
+## Portfolio checks
+
+Run `node --test tests/portfolio.test.cjs` with Node 20+ to check identity, canonical metadata, all six project links and JavaScript-free visibility. Check keyboard focus and reduced motion at mobile and desktop widths before deployment. Search indexing remains controlled by the search provider.
