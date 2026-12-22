@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kabeesh395-oss.github.io/kabeesh395-oss/sitemap.xml
