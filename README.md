@@ -19,6 +19,8 @@ I build practical software products and explore AI-powered workflows, automation
 | Career Hub | Career-readiness workflows for students | [career](https://github.com/kabeesh395-oss/career) |
 | BENXAUTOMATION | Video and content workflow automation | [BENXAUTOMATION](https://github.com/kabeesh395-oss/BENXAUTOMATION) |
 | AutoClip | Transcription-assisted video clipping workflow | [AutoClip](https://github.com/kabeesh395-oss/AutoClip) |
+| AI Competition Scout | Discovery and deadline reporting | [AI-COMPETITION-SCOUT](https://github.com/kabeesh395-oss/AI-COMPETITION-SCOUT) |
+| BrandFlow | Brand content planning and approvals | [Brandflow](https://github.com/kabeesh395-oss/Brandflow) |
 
 Projects are under active development; descriptions communicate their focus rather than claiming production readiness.
 
@@ -27,7 +29,9 @@ Projects are under active development; descriptions communicate their focus rath
 The site is a responsive static HTML portfolio hosted with GitHub Pages. It includes:
 - Descriptive page title and meta description
 - Canonical URL and social sharing metadata
-- Schema.org Person structured data
+- Schema.org ProfilePage with Person as mainEntity, real project links and a name-first heading
+- Crawlable favicon and branded social preview image
+- Progressive enhancement: content remains visible without JavaScript; skip navigation and reduced motion supported
 - `robots.txt` and `sitemap.xml`
 - Semantic page sections and links to verified public profiles
 
